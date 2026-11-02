@@ -309,6 +309,35 @@
       color: var(--text-muted);
     }
 
+    /* ─── Portrait Trio (three portrait or square frames, natural ratio) ─── */
+    .portrait-trio {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(0.5rem, 1.5vw, 1.5rem);
+      padding: 0 clamp(1rem, 3vw, 3rem);
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .portrait-trio img { width: 100%; height: auto; display: block; }
+    .portrait-pair.natural img { aspect-ratio: auto; }
+    .landscape-pair.natural img { aspect-ratio: auto; }
+
+    /* ─── Chapter Head (Recent Work) ─── */
+    .chapter-head {
+      text-align: center;
+      padding: clamp(2rem, 6vw, 4rem) clamp(1rem, 3vw, 3rem) clamp(1rem, 3vw, 2rem);
+    }
+    .session-meta {
+      text-align: center;
+      font-family: var(--sans);
+      font-size: clamp(0.55rem, 1vw, 0.7rem);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin: -1rem auto clamp(1.5rem, 3vw, 2.5rem);
+      padding: 0 1rem;
+    }
+
     /* ─── Session Header ─── */
     .session-header {
       display: flex;
@@ -494,6 +523,7 @@
 
     /* ─── Responsive: Tablet ─── */
     @media (max-width: 768px) {
+      .portrait-trio { grid-template-columns: 1fr; max-width: 80vw; }
       .landscape-pair { grid-template-columns: 1fr; }
       .landscape-pair img { aspect-ratio: auto; }
       .portrait-pair { grid-template-columns: 1fr; max-width: 80vw; margin-left: auto; margin-right: auto; }
@@ -616,6 +646,256 @@
 
   <div class="divider-section"><div class="divider"></div></div>
 
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- RECENT WORK 2026 -->
+  <!-- ═══════════════════════════════════════ -->
+  <div class="section-header chapter-head reveal">
+    <p class="section-label">Recent Work</p>
+    <h2 class="section-title">Fall 2026</h2>
+    <p class="section-desc">Weddings &ensp;&middot;&ensp; Proposals &ensp;&middot;&ensp; Elopements &ensp;&middot;&ensp; Engagements</p>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- RECENT 01: KIMBERLY & ROBERT -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section">
+    <div class="session-header reveal">
+      <h3>Kimberly &amp; Robert <span class="session-type">Wedding</span></h3>
+    </div>
+    <p class="session-meta reveal">Douglasville, GA &ensp;&middot;&ensp; October 2026 &ensp;&middot;&ensp; Design by Draped by Jade</p>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/kr-forehead-to-forehead.jpg"
+           alt="Kimberly and Robert forehead to forehead, his Navy dress whites and her lace veil" loading="lazy">
+      <img class="gallery-img" src="images/recent/kr-the-laugh.jpg"
+           alt="Kimberly laughing beside Robert, her bouquet of burgundy and blush roses" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/kr-the-arch.jpg"
+           alt="Kimberly and Robert beneath the ceremony arch designed by Draped by Jade" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/kr-the-vows.jpg"
+           alt="Robert at the microphone, a tear as he speaks his vows" loading="lazy">
+      <img class="gallery-img" src="images/recent/kr-almost-a-kiss.jpg"
+           alt="Kimberly and Robert, a moment before the kiss in soft light" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/kr-heart-hands.jpg"
+           alt="Kimberly and Robert making heart hands" loading="lazy">
+    </div>
+  </section>
+
+  <div class="divider-section"><div class="divider"></div></div>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- RECENT 02: TAY & KENNEDY -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section">
+    <div class="session-header reveal">
+      <h3>Tay &amp; Kennedy <span class="session-type">Proposal &amp; Elopement</span></h3>
+    </div>
+    <p class="session-meta reveal">The rose wall, then Berry College &ensp;&middot;&ensp; September 2026</p>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-just-engaged.jpg"
+           alt="Tay and Kennedy just engaged before the red rose wall" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-trio gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-the-proposal.jpg"
+           alt="The proposal in front of the red rose wall" loading="lazy">
+      <img class="gallery-img" src="images/recent/tk-her-answer.jpg"
+           alt="Her answer, a hand to her face" loading="lazy">
+      <img class="gallery-img" src="images/recent/tk-the-ring.jpg"
+           alt="The ring, just placed" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-the-kiss.jpg"
+           alt="The kiss at Berry College" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-trio gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-stone-wall.jpg"
+           alt="The couple against a stone wall, Berry College" loading="lazy">
+      <img class="gallery-img" src="images/recent/tk-lifted.jpg"
+           alt="The bride lifted in her groom's arms" loading="lazy">
+      <img class="gallery-img" src="images/recent/tk-carried.jpg"
+           alt="The groom carrying the bride across the grounds" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-the-dip.jpg"
+           alt="The dip at Berry College" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-under-the-arch.jpg"
+           alt="The couple beneath a stone arch" loading="lazy">
+      <img class="gallery-img" src="images/recent/tk-veil-and-ring.jpg"
+           alt="The veil and the ring, close" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-the-colonnade.jpg"
+           alt="The colonnade at Berry College" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image narrow gallery-row reveal">
+      <img class="gallery-img" src="images/recent/tk-on-the-steps.jpg"
+           alt="Tay and Kennedy on the steps" loading="lazy">
+    </div>
+  </section>
+
+  <div class="divider-section"><div class="divider"></div></div>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- RECENT 03: LUAN & SARAH -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section">
+    <div class="session-header reveal">
+      <h3>Luan &amp; Sarah <span class="session-type">Proposal</span></h3>
+    </div>
+    <p class="session-meta reveal">A rain-wet bridge &ensp;&middot;&ensp; September 2026</p>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/ls-arms-wide.jpg"
+           alt="Luan and Sarah, arms wide on the bridge" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/ls-the-question.jpg"
+           alt="Luan on one knee asking the question, Sarah's hand to her mouth" loading="lazy">
+      <img class="gallery-img" src="images/recent/ls-kiss-portrait.jpg"
+           alt="Luan and Sarah kiss beneath the trees after the proposal" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-trio gallery-row reveal">
+      <img class="gallery-img" src="images/recent/ls-laugh-square.jpg"
+           alt="Luan and Sarah laughing cheek to cheek" loading="lazy">
+      <img class="gallery-img" src="images/recent/ls-ring-macro.jpg"
+           alt="The ring sliding onto Sarah's finger" loading="lazy">
+      <img class="gallery-img" src="images/recent/ls-twirl-square.jpg"
+           alt="Luan kisses Sarah's hand as her cream dress twirls" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/ls-bridge-cinematic.jpg"
+           alt="The wooden bridge, cinematic wide" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-trio gallery-row reveal">
+      <img class="gallery-img" src="images/recent/ls-hands-rail.jpg"
+           alt="Hands joined on the wooden rail" loading="lazy">
+      <img class="gallery-img" src="images/recent/ls-creek-kiss-mono.jpg"
+           alt="Kiss by the creek, black and white" loading="lazy">
+      <img class="gallery-img" src="images/recent/ls-finale-mono.jpg"
+           alt="Luan looking up at Sarah, black and white" loading="lazy">
+    </div>
+  </section>
+
+  <div class="divider-section"><div class="divider"></div></div>
+
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- RECENT 04: JERRY & SYDNEY -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="section">
+    <div class="session-header reveal">
+      <h3>Jerry &amp; Sydney <span class="session-type">Studio Engagement</span></h3>
+    </div>
+    <p class="session-meta reveal">White drape, satin and a black suit &ensp;&middot;&ensp; August 2026</p>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-throne.jpg"
+           alt="Jerry and Sydney on the throne, studio session" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="landscape-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-hand-on-face.jpg"
+           alt="Sydney's hand on Jerry's face" loading="lazy">
+      <img class="gallery-img" src="images/recent/js-earring.jpg"
+           alt="Sydney in profile, the earring and the ring" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-sydney.jpg"
+           alt="Sydney, full length in ivory satin" loading="lazy">
+      <img class="gallery-img" src="images/recent/js-jerry.jpg"
+           alt="Jerry, full length in a black three-piece suit" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-reclining.jpg"
+           alt="Jerry and Sydney on the settee" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="portrait-pair natural gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-kiss-square.jpg"
+           alt="Jerry kisses Sydney's temple" loading="lazy">
+      <img class="gallery-img" src="images/recent/js-ring.jpg"
+           alt="Sydney's ring hand over Jerry's shoulder" loading="lazy">
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="full-image contained gallery-row reveal">
+      <img class="gallery-img" src="images/recent/js-kiss-mono.jpg"
+           alt="The kiss, black and white" loading="lazy">
+    </div>
+  </section>
+
+  <div class="divider-section"><div class="divider"></div></div>
+
+
+  <div class="section-header chapter-head reveal">
+    <p class="section-label">Earlier Work</p>
+    <h2 class="section-title">Selected Sessions</h2>
+  </div>
 
   <!-- ═══════════════════════════════════════ -->
   <!-- SECTION 1: BRIDAL EDITORIAL -->
@@ -789,8 +1069,8 @@
   <footer class="footer">
     <p class="footer-brand">Marcus Jerido</p>
     <div class="footer-links">
-      <a href="mailto:marcus@trdmediagroup.com">Email</a>
-      <a href="https://www.instagram.com/olmarc.thedirector" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:info@trdmediagrp.com">Email</a>
+      <a href="https://www.instagram.com/olmarcthedirector" target="_blank" rel="noopener">Instagram</a>
       <a href="https://trdmediagrp.com" target="_blank" rel="noopener">Website</a>
     </div>
     <p class="footer-copy">&copy; 2026 TRD Media Group. All rights reserved.</p>
